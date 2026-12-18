@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蓝猫影院_私人影院观影空间_家庭影院设备方案</title>
+<meta name="description" content="蓝猫影院专注私人影院与家庭影音空间方案，提供激光投影、环绕声学、智能中控与观影空间设计，覆盖多种预算与户型需求。">
+<meta name="keywords" content="蓝猫影院,私人影院,家庭影院,影音空间,激光投影,环绕声">
+<meta name="author" content="蓝猫影院">
+<meta property="og:title" content="蓝猫影院_私人影院观影空间_家庭影院设备方案">
+<meta property="og:description" content="蓝猫影院专注私人影院与家庭影音空间方案，提供激光投影、环绕声学、智能中控与观影空间设计。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.lanmaocine.cn/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "蓝猫影院",
+  "alternateName": "蓝猫影院私人影音空间",
+  "url": "https://www.lanmaocine.cn/",
+  "logo": "https://www.lanmaocine.cn/logo.png",
+  "description": "蓝猫影院专注私人影院与家庭影音空间方案，提供激光投影、环绕声学、智能中控与观影空间设计。",
+  "foundingDate": "2016-05-18",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "杭州",
+    "streetAddress": "滨江区影院设计中心"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+86-400-800-1626",
+    "availableLanguage": ["zh-CN"]
+  },
+  "sameAs": [
+    "https://weibo.com/lanmaocine",
+    "https://www.xiaohongshu.com/user/lanmaocine"
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#131a26;
+  --ink-2:#3b4658;
+  --ink-3:#6a7688;
+  --paper:#f4f6fa;
+  --paper-2:#ffffff;
+  --brand:#1f5fd6;
+  --brand-2:#0e3b93;
+  --accent:#f2a52e;
+  --line:#dde3ec;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(19,26,38,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,3vw,1.9rem)}
+h3{font-size:1.1rem}
+p{margin:0 0 1em}
+.container{width:92%;max-width:var(--max);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:200}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:1px}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+nav.main ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+nav.main a{color:var(--ink-2);font-size:.95rem;padding:.25rem 0;border-bottom:2px solid transparent}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:1px solid transparent;border-radius:999px;cursor:pointer;
+  font-family:inherit;font-size:.93rem;padding:.55rem 1.15rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);text-decoration:none;box-shadow:0 6px 18px rgba(31,95,214,.32)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid rgba(242,165,46,.65);outline-offset:2px}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer}
+.burger span{display:block;width:20px;height:2px;background:var(--ink-2);margin:4px 0;border-radius:2px;transition:.2s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(circle at 78% 18%,rgba(31,95,214,.35),transparent 55%),
+             radial-gradient(circle at 12% 82%,rgba(242,165,46,.22),transparent 52%),
+             linear-gradient(160deg,#101a2c 0%,#172640 48%,#0d1524 100%);
+  color:#eef2fa;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0 1px,transparent 1px 76px);
+  pointer-events:none;
+}
+.hero-inner{
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:2.4rem;
+  align-items:center;padding:4.2rem 0 3.6rem;position:relative;z-index:2;
+}
+.hero-tag{
+  display:inline-block;padding:.28rem .85rem;border-radius:999px;
+  background:rgba(242,165,46,.16);color:#ffcf7a;border:1px solid rgba(242,165,46,.4);
+  font-size:.82rem;letter-spacing:.08em;margin-bottom:1rem;
+}
+.hero h1{color:#fff}
+.hero h1 em{font-style:normal;color:#8fb6ff}
+.hero p.lead{color:#c3cee2;font-size:1.05rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 1.6rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:2rem;border-top:1px solid rgba(255,255,255,.14);padding-top:1.2rem}
+.hero-stats b{display:block;font-size:1.55rem;color:#fff;letter-spacing:.5px}
+.hero-stats span{font-size:.84rem;color:#9aa9c2}
+.hero-media{position:relative;border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.14)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.6rem 1.1rem .9rem;
+  background:linear-gradient(to top,rgba(6,12,22,.92),transparent);
+  font-size:.85rem;color:#cfd9ea;
+}
+
+/* section base */
+section{padding:3.6rem 0}
+section.alt{background:var(--paper-2)}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head .kicker{color:var(--brand);font-size:.85rem;letter-spacing:.16em;font-weight:700;margin-bottom:.4rem}
+.sec-head p{color:var(--ink-3);margin-bottom:0}
+.grid{display:grid;gap:1.4rem}
+.g-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+
+.card{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;
+  display:flex;flex-direction:column;
+}
+section.alt .card{background:var(--paper)}
+.card:hover{transform:translateY(-4px);border-color:rgba(31,95,214,.45);box-shadow:0 16px 36px rgba(19,26,38,.12)}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.card .num{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:rgba(31,95,214,.1);color:var(--brand);font-weight:800;margin-bottom:.9rem;
+}
+.card-media{border-radius:12px;overflow:hidden;margin:-.4rem -.4rem 1rem}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .45s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+
+/* product filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--paper-2);color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.9rem;cursor:pointer;font-family:inherit;
+  transition:.18s;
+}
+section.alt .chip{background:var(--paper)}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.5rem}
+.search-box input{
+  font-family:inherit;font-size:.92rem;padding:.5rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--paper-2);min-width:12rem;color:var(--ink);
+}
+.empty-msg{display:none;padding:1.6rem;text-align:center;color:var(--ink-3);border:1px dashed var(--line);border-radius:var(--radius);background:var(--paper-2)}
+.empty-msg.show{display:block}
+.product-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.tag{font-size:.78rem;padding:.2rem .6rem;border-radius:6px;background:rgba(31,95,214,.09);color:var(--brand-2)}
+.price{font-weight:800;color:var(--brand-2);font-size:1.05rem;margin-top:.8rem;display:block}
+
+/* case / feature */
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px rgba(242,165,46,.18);
+}
+
+/* news */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:88px minmax(0,1fr);gap:1.1rem;align-items:start;
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;transition:.2s;cursor:pointer;
+}
+section.alt .news-item{background:var(--paper)}
+.news-item:hover{border-color:rgba(31,95,214,.45);transform:translateX(4px)}
+.news-date{text-align:center;border-right:1px solid var(--line);padding-right:.6rem}
+.news-date b{display:block;font-size:1.35rem;color:var(--brand)}
+.news-date span{font-size:.76rem;color:var(--ink-3)}
+.news-item h3{margin-bottom:.35rem;font-size:1.02rem}
+.news-item p{margin:0;color:var(--ink-3);font-size:.9rem}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--paper-2);margin-bottom:.8rem;overflow:hidden}
+section.alt .faq-item{background:var(--paper)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  font-size:1rem;font-weight:600;color:var(--ink);padding:1rem 1.2rem;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .ico{flex:none;width:22px;height:22px;border-radius:50%;background:rgba(31,95,214,.1);color:var(--brand);display:grid;place-items:center;font-size:.85rem;transition:transform .25s}
+.faq-q[aria-expanded="true"] .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{padding-bottom:1rem;color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* newsletter + contact */
+.cta-panel{
+  background:linear-gradient(135deg,#13233d,#1d3a68 62%,#0f1d33);
+  color:#e9eef8;border-radius:20px;padding:2.6rem;display:grid;
+  grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:2rem;align-items:center;
+}
+.cta-panel h2{color:#fff}
+.cta-panel p{color:#b9c6dc;margin-bottom:0}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 12rem;font-family:inherit;font-size:.95rem;padding:.7rem 1rem;border-radius:999px;
+  border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#fff;
+}
+.form-row input::placeholder{color:#9fb0c8}
+.form-row input:focus{outline:3px solid rgba(242,165,46,.7);border-color:transparent}
+.form-note{font-size:.82rem;color:#93a4be;margin:.7rem 0 0}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:300;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+footer.site{background:#0e1626;color:#a8b5c9;padding:3rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:2rem}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin-bottom:.5rem}
+footer.site a{color:#a8b5c9;font-size:.9rem}
+footer.site a:hover{color:#fff}
+.foot-brand p{font-size:.9rem;max-width:24rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;color:#7d8ca3;
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:250;border:none;cursor:pointer;
+  width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff;
+  font-size:1rem;box-shadow:0 8px 22px rgba(31,95,214,.4);
+  opacity:0;visibility:hidden;transition:.25s;
+}
+.back-top.show{opacity:1;visibility:visible}
+.back-top:hover{background:var(--brand-2)}
+
+@media (max-width:1024px){
+  .g-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 2.6rem}
+  .hero-media{order:-1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 26px rgba(19,26,38,.12);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  nav.main.open{max-height:320px}
+  nav.main ul{flex-direction:column;gap:0;padding:.4rem 4%}
+  nav.main li{border-bottom:1px solid var(--line)}
+  nav.main li:last-child{border-bottom:none}
+  nav.main a{display:block;padding:.85rem 0}
+  .burger{display:block}
+  .nav-actions .btn-ghost{display:none}
+  .g-3,.g-2,.g-4,.split,.cta-panel{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .cta-panel{padding:1.8rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;min-width:0}
+  .foot-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:64px minmax(0,1fr);gap:.8rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="蓝猫影院首页">
+      <span class="logo-mark" aria-hidden="true">蓝</span>蓝猫影院
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#space">观影空间</a></li>
+        <li><a href="#product">方案与设备</a></li>
+        <li><a href="#cases">案例解析</a></li>
+        <li><a href="#news">影音资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary" href="#contact">预约设计</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-tag">私人影音空间整体方案</span>
+        <h1 id="hero-title">蓝猫影院：把一间房，做成值得反复回味的<em>私人影院</em></h1>
+        <p class="lead">蓝猫影院从声学、光学与动线三件事出发，为住宅地下室、客厅与独立影音室提供可落地的家庭影院方案。我们不做堆砌参数的系统，而是围绕家庭真实的使用节奏，把激光投影、环绕声、声道布局与智能中控调校到刚刚好的状态。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#product">查看方案与设备</a>
+          <a class="btn btn-ghost" style="color:#dbe4f3;border-color:rgba(255,255,255,.28)" href="#cases">看看实际案例</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>10 年</b><span>影音空间设计与交付经验</span></div>
+          <div><b>1600+</b><span>已交付家庭影院项目</span></div>
+          <div><b>28 城</b><span>上门勘测与安装服务</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=1200&q=70" alt="蓝猫影院设计的家庭影音室，暗色吸音墙面搭配大屏激光投影与环绕声系统" width="1200" height="900" loading="eager">
+        <figcaption>蓝猫影院实景影音室：吸音软包背景、嵌入式灯带与独立环绕声道，形成低反射观影环境。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">ABOUT LANMAO</div>
+        <h2 id="about-title">蓝猫影院是一家怎样的影音方案公司</h2>
+        <p>蓝猫影院成立于 2016 年，长期只做一件事：让家庭也能获得接近商业影院的沉浸观感，同时不牺牲日常使用的舒适度。我们坚持先勘测、再动声学、后选设备的工作顺序。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <div class="num" aria-hidden="true">01</div>
+          <h3>先看房间，再谈设备</h3>
+          <p>入户勘测会记录房间长宽高、门窗位置、结构承重、强电走向与听音位距离。房间比例决定低频驻波的形态，这一步做扎实，后续的家庭影院方案才不会靠加钱来救场。</p>
+        </article>
+        <article class="card">
+          <div class="num" aria-hidden="true">02</div>
+          <h3>声学与光学同步设计</h3>
+          <p>反射声处理与屏幕亮度测算同步推进。蓝猫影院会按屏幕对角线、投影距离与环境光给出亮度余量，避免白天偏暗、夜晚刺眼这类常见回访问题。</p>
+        </article>
+        <article class="card">
+          <div class="num" aria-hidden="true">03</div>
+          <h3>把复杂留给自己</h3>
+          <p>幕布、功放、中控、灯光、座椅的调试记录全部归档。交付后用户只需记住一个按键，开机即进入观影模式，其余切换由智能中控完成。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="space" aria-labelledby="space-title">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">SPACE PLANNING</div>
+        <h2 id="space-title">能兼容日常生活的四类观影空间</h2>
+        <p>不同户型的私人影院解法差异很大。以下四类空间是蓝猫影院项目中占比最高的类型，供你判断自家更接近哪一种。</p>
+      </div>
+      <div class="grid g-2">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1585647347384-2593bc35786b?auto=format&fit=crop&w=900&q=70" alt="独立地下室改建的家庭影院，深色吸音墙面配落地环绕音箱与低矮观影沙发" loading="lazy" width="900" height="562">
+          </div>
+          <h3>独立影音室</h3>
+          <p>约 20 至 45 平方米的地下室或独立房间，具备完整声学处理条件。可容纳 7.1.4 声道并配独立低音炮，观影与演出类内容兼容，是家庭影院体验上限最高的一类空间。</p>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="客厅改造的私人影院场景，壁挂大屏与隐藏式音箱搭配浅色沙发" loading="lazy" width="900" height="562">
+          </div>
+          <h3>客厅一体化</h3>
+          <p>不破坏硬装，以壁挂屏幕、隐藏走线、条形声学面板和次低音完成改造。白天是客厅，晚上一键切换到观影模式，适合以生活方式为重心的家庭。</p>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="桌面近距离观影空间，投影画面与环绕音箱摆位示意" loading="lazy" width="900" height="562">
+          </div>
+          <h3>小户型投影角</h3>
+          <p>60 至 90 平方米住宅中切出一面墙，用短焦激光投影配 2.1 声道完成观影角。蓝猫影院会重点控制幕布环境光干扰与音箱柜体共振，小空间也能有稳定低频。</p>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?auto=format&fit=crop&w=900&q=70" alt="多功能影音空间，兼作家庭聚会的影院座椅与投影幕布" loading="lazy" width="900" height="562">
+          </div>
+          <h3>多功能聚会厅</h3>
+          <p>兼顾影院、游戏与家庭聚会。采用可收纳幕布与移动低音方案，配合可编程场景灯光，在观影、赛事、桌游之间快速切换，适合周末常有访客的家庭。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="product" aria-labelledby="product-title">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">SOLUTIONS</div>
+        <h2 id="product-title">蓝猫影院方案与设备清单</h2>
+        <p>按预算区间与空间类型筛选，快速找到接近你实际情况的家庭影院组合。点击标签可即时过滤，也可在搜索框输入“激光”“地下室”“游戏”等关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="方案筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="laser" type="button">激光投影</button>
+        <button class="chip" data-filter="acoustic" type="button">声学处理</button>
+        <button class="chip" data-filter="basement" type="button">地下室</button>
+        <button class="chip" data-filter="game" type="button">游戏影音</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索方案、设备或关键词" aria-label="搜索方案、设备或关键词">
+          <button class="btn btn-primary" id="searchBtn" type="button">筛选</button>
+        </div>
+      </div>
+
+      <div class="grid g-3" id="productGrid">
+        <article class="card" data-tags="laser basement" data-title="深蓝入门激光影院方案">
+          <h3>深蓝 · 入门激光影院</h3>
+          <p>适合 18 至 25 平方米独立房间，采用 4K 长焦激光投影、100 英寸抗光幕布与 5.1 声道布局。低频交由独立密闭低音炮，避免小房间常见的轰鸣感。</p>
+          <div class="product-meta"><span class="tag">激光投影</span><span class="tag">5.1 声道</span></div>
+          <span class="price">参考预算 3.2 万起</span>
+        </article>
+        <article class="card" data-tags="acoustic basement" data-title="静界声学处理套装">
+          <h3>静界 · 声学处理套装</h3>
+          <p>包含前墙扩散体、侧墙吸音模块、天花声桥与角部低频陷阱，针对房间实测的混响时间做配比。蓝猫影院提供整体色卡，与木饰面、软包同批生产。</p>
+          <div class="product-meta"><span class="tag">声学处理</span><span class="tag">定制色卡</span></div>
+          <span class="price">参考预算 1.8 万起</span>
+        </article>
+        <article class="card" data-tags="laser game" data-title="流星超短焦客厅方案">
+          <h3>流星 · 超短焦客厅</h3>
+          <p>贴墙 30 厘米即可投出 100 英寸画面，配升降幕布与隐藏式后置环绕。游戏模式延迟可控在低位，适合主机与客厅影音两用。</p>
+          <div class="product-meta"><span class="tag">超短焦</span><span class="tag">游戏模式</span></div>
+          <span class="price">参考预算 4.6 万起</span>
+        </article>
+        <article class="card" data-tags="laser basement acoustic" data-title="深潜 7.1.4 全景声影院">
+          <h3>深潜 · 7.1.4 全景声</h3>
+          <p>面向 35 平方米以上独立影音室，声道覆盖天空反射层，配合声学整装与独立低音阵列。蓝猫影院会在完工后进行全频段校准并出具有效报告。</p>
+          <div class="product-meta"><span class="tag">全景声</span><span class="tag">独立影音室</span></div>
+          <span class="price">参考预算 12 万起</span>
+        </article>
+        <article class="card" data-tags="game acoustic" data-title="夜航声学吸音小户型套装">
+          <h3>夜航 · 小户型声学</h3>
+          <p>面向小空间的紧凑声学组合，以可墙面粘贴的吸音板和角落低频处理为主，不占面积、不破完整墙面，适合公寓与出租房场景。</p>
+          <div class="product-meta"><span class="tag">免破坏</span><span class="tag">紧凑摆位</span></div>
+          <span class="price">参考预算 0.9 万起</span>
+        </article>
+        <article class="card" data-tags="laser acoustic" data-title="星图智能中控与灯光联动">
+          <h3>星图 · 智能中控联动</h3>
+          <p>把投影、功放、幕布、灯光与窗帘纳入一个场景。入场、观影、暂停、散场四种模式一键切换，支持语音与手机端，兼容常见家居协议。</p>
+          <div class="product-meta"><span class="tag">智能中控</span><span class="tag">场景灯光</span></div>
+          <span class="price">参考预算 1.5 万起</span>
+        </article>
+      </div>
+      <p class="empty-msg" id="emptyMsg">没有找到匹配的方案，请尝试其他关键词，或点击“全部”查看完整清单。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="cases" aria-labelledby="cases-title">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">CASES</div>
+        <h2 id="cases-title">案例解析：三处真实空间的取舍</h2>
+        <p>下面三个案例来自蓝猫影院近两年的交付记录，均已按业主同意匿名处理。它们代表三种常见困境与对应的解决方案。</p>
+      </div>
+
+      <div class="split" style="margin-bottom:2.8rem">
+        <div>
+          <h3>案例一：32 平方米地下室的低频陷阱</h3>
+          <p>业主计划把地下室改成独立家庭影院，但相邻是卧室，担心低频外泄。勘测发现房间长宽比接近 2:1，容易在低频段形成驻波，墙角叠加尤其明显。</p>
+          <ul class="checklist">
+            <li>在四个竖向墙角设置低频陷阱，减弱叠加驻波的能量堆积。</li>
+            <li>前墙采用扩散与吸音混合处理，保留足够的中频清晰度。</li>
+            <li>地面铺设减振垫，把低音与楼板之间做成柔性接触。</li>
+            <li>完测结果显示，隔壁房间在观影音压下的噪声可控。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=70" alt="蓝猫影院地下室影音室案例，墙角安装低频陷阱并配深色吸音墙面" loading="lazy" width="900" height="675">
+      </div>
+
+      <div class="split" style="margin-bottom:2.8rem">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=70" alt="蓝猫影院客厅改造案例，超短焦投影配升降幕布，白天仍保持客厅通透" loading="lazy" width="900" height="675">
+        <div>
+          <h3>案例二：客厅不改硬装的观影改造</h3>
+          <p>业主明确不希望拆改吊顶和墙面，希望客厅白天照常使用。蓝猫影院给出“短焦投影加升降幕布”的方案，把设备的存在感压缩到最低。</p>
+          <ul class="checklist">
+            <li>幕布安装于窗侧凹位，白色幕面收起后与墙面齐平。</li>
+            <li>环绕音箱采用壁挂薄型款，线缆走踢脚线内部通道。</li>
+            <li>投影亮度按白天环境光测算，保留约三成余量。</li>
+            <li>观影模式启动后自动关窗帘、降幕、切换功放输入。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="split">
+        <div>
+          <h3>案例三：20 平方米小影音室的声道排布</h3>
+          <p>房间较小，业主原本打算选择 7.1 声道，蓝猫影院建议改为 5.1.2 并强化侧墙处理。小空间里声道数量增加过快，往往换来的是声像模糊而非沉浸。</p>
+          <ul class="checklist">
+            <li>前三个声道角度按听音位精确复核，避免偏轴。</li>
+            <li>天空声道沿天花反射区布置，配合吊顶暗藏灯槽。</li>
+            <li>座椅距后墙预留足够距离，减少后墙反射干扰。</li>
+            <li>对游戏与电影两套场景分别保存调校参数。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=900&q=70" alt="蓝猫影院小型影音室案例，天空声道音箱嵌入吊顶，座椅面对投影幕" loading="lazy" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">INSIGHTS</div>
+        <h2 id="news-title">影音资讯与选购解析</h2>
+        <p>关于激光投影、声学处理与家庭影院配置的近期观点，帮助你在预算与效果之间做出更清醒的判断。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><b>02</b><span>2026-12</span></div>
+          <div>
+            <h3>激光光源进入家庭影院主流价位后，选型逻辑发生了什么变化</h3>
+            <p>光源寿命延长让亮度衰减不再是主要顾虑，选型重点转向色域覆盖与环境光适应能力。蓝猫影院建议按实际观影时段选屏幕增益，而不是一味追求高亮度。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>21</b><span>2026-11</span></div>
+          <div>
+            <h3>声学处理不等于满墙吸音：家庭影院容易走偏的三个方向</h3>
+            <p>过度吸音会让声场发闷，扩散不足会让空间感塌陷。合理的做法是按频段分区处理，在中高频保持清晰的同时，把低频能量控制住。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>09</b><span>2026-11</span></div>
+          <div>
+            <h3>小户型也能做家庭影院：从一面墙开始的改造思路</h3>
+            <p>超短焦投影与紧凑型声学套装的成熟，让六七十平方米的住宅同样可以获得完整观影体验。关键在摆位与屏幕反射控制。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>27</b><span>2026-10</span></div>
+          <div>
+            <h3>观影与游戏双场景：中控场景预设如何减少切换成本</h3>
+            <p>延迟、输入源与画面模式需要同步切换。把这三项绑定到一个场景按钮上，是蓝猫影院在双用途影音室里最常见的优化。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2 id="faq-title">家庭影院常见问题</h2>
+        <p>以下问题来自咨询阶段的高频提问，展开即可查看解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">做一套私人影院大概需要多少预算？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>预算与空间条件和声道规模直接相关。小户型投影角通常在 1 万元以内起步；客厅一体化改造在 3 万至 6 万元区间；独立影音室含声学整装在 8 万元以上。蓝猫影院会在勘测后给出分档预算，标注可延后升级的项目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">客厅做家庭影院会不会影响白天的正常使用？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不会。幕布可收起、音箱可壁挂或隐藏、线缆可走踢脚线通道。蓝猫影院在客厅方案中会优先考虑设备收起后的整齐度，让观影陈设不影响日常起居。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">声学处理需要动到硬装吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>视空间条件而定。独立影音室一般建议在装修阶段同步处理，效果更可控；已入住的住宅可选择免破坏的吸音板和角落低频处理，以低侵入方式改善混响与低频堆积。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">激光投影和传统灯泡机，现在怎么选？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在主流价位段，激光光源的亮度稳定性与使用寿命更有优势，开机即亮也省去等待。若对色域有更高要求，蓝猫影院会根据预算推荐对应等级的机型，而不是统一口径。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">交付后出现问题怎么办？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>蓝猫影院提供整机与安装质保，调试记录与设备清单会交付给业主。涉及声学与中控的场景，可按远程方式协助检查，必要时安排上门复核。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="cta-panel">
+        <div>
+          <h2 id="contact-title">预约蓝猫影院上门勘测</h2>
+          <p>留下联系方式，我们的方案顾问会先了解房间条件与使用习惯，再约定勘测时间。勘测结果包含空间初判、预算分档与实施顺序建议。</p>
+        </div>
+        <div>
+          <form class="form-row" id="contactForm" novalidate>
+            <label class="skip" for="contactInput">您的手机号或邮箱</label>
+            <input id="contactInput" type="text" inputmode="email" placeholder="手机号或邮箱" autocomplete="email">
+            <button class="btn btn-primary" type="submit">提交预约</button>
+          </form>
+          <p class="form-note">信息仅用于方案沟通，不会用于其他用途。也可致电 400-800-1626。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>蓝猫影院</h3>
+        <p>蓝猫影院专注私人影院与家庭影音空间整体方案，从声学处理、投影亮度测算到智能中控场景联动，提供勘测、设计、施工与调试的一体化服务。</p>
+      </div>
+      <div>
+        <h3>服务内容</h3>
+        <ul>
+          <li><a href="#space">独立影音室设计</a></li>
+          <li><a href="#product">激光投影配置</a></li>
+          <li><a href="#product">声学处理施工</a></li>
+          <li><a href="#product">智能中控联动</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>信息入口</h3>
+        <ul>
+          <li><a href="#cases">实际案例</a></li>
+          <li><a href="#news">影音资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">预约勘测</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>服务热线：400-800-1626</li>
+          <li>设计中心：杭州滨江区</li>
+          <li>服务范围：28 城上门</li>
+          <li>工作时间：09:00 - 20:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 蓝猫影院 版权所有</span>
+      <span>私人影院 · 家庭影院 · 影音空间方案</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 方案筛选与搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#productGrid .card');
+  var emptyMsg = document.getElementById('emptyMsg');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = ((card.getAttribute('data-title') || '') + ' ' + card.textContent).toLowerCase();
+      var okFilter = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var okKw = kw === '' || text.indexOf(kw) !== -1;
+      var show = okFilter && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyMsg.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? '0px' : panel.scrollHeight + 'px';
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 预约表单提示 */
+  var form = document.getElementById('contactForm');
+  var input = document.getElementById('contactInput');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = input.value.trim();
+    if(val.length < 5){
+      showToast('请填写有效的手机号或邮箱');
+      input.focus();
+      return;
+    }
+    showToast('预约已提交，方案顾问将尽快与您联系');
+    input.value = '';
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 案例新闻项点击提示 */
+  document.querySelectorAll('.news-item').forEach(function(item){
+    item.addEventListener('click', function(){
+      var title = item.querySelector('h3');
+      if(title) showToast('已选中：' + title.textContent.slice(0,16) + '…');
+    });
+  });
+})();
+</script>
+</body>
+</html>
